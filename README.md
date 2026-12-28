@@ -60,3 +60,4 @@ DESIGN WEB/
 2. Buka file `index.html` menggunakan peramban web modern (seperti Google Chrome, Microsoft Edge, atau Mozilla Firefox).
 3. Pastikan perangkat terhubung ke internet agar Bootstrap, Bootstrap Icons, dan Google Fonts dapat dimuat dari CDN.
 "# PROJEK-DESIGN-WEB" 
+"# PROJEK-DEISGN-WEB" 
